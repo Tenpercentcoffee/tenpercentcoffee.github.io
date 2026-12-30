@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tenpercentcoffee.sallang",
+      "sha256_cert_fingerprints": [
+        "B6:69:CE:1E:EE:12:98:72:8D:CD:81:58:2E:4C:84:49:E6:5D:19:CB:E9:D7:F6:50:D1:53:E3:A3:B9:CC:8A:49",
+        "0F:58:68:9A:B4:FD:72:34:EB:B5:9F:74:C5:20:80:45:09:CB:AC:BB:53:5D:DD:B6:01:7F:1E:5C:E8:58:A0:3F",
+        "17:2F:47:39:1A:AA:A6:87:30:6A:6F:C2:03:DB:66:BE:53:0B:AF:F0:83:94:28:B7:3E:EC:FB:0F:36:9A:F2:08"
+      ]
+    }
+  }
+]

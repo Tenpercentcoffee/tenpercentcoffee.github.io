@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>계정 및 데이터 삭제 · 살랑</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=7" />
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #F5F6F2;
+        color: #111827;
+        line-height: 1.65;
+        padding: 24px 16px 48px;
+      }
+      .wrap {
+        max-width: 680px;
+        margin: 0 auto;
+        background: #FFFFFF;
+        border-radius: 26px;
+        border: 1px solid rgba(15, 23, 42, 0.06);
+        box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.07);
+        padding: 28px 24px;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 18px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+      }
+      .brand { font-size: 13px; font-weight: 800; color: #4D7C0F; text-decoration: none; }
+      .nav { display: flex; gap: 10px; font-size: 12.5px; font-weight: 700; }
+      .nav a { color: #6B7280; text-decoration: none; }
+      .nav a.active { color: #111827; text-decoration: underline; }
+      h1 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 4px; }
+      .date { font-size: 12.5px; color: #6B7280; margin-bottom: 22px; }
+      section {
+        background: #F8F9F6;
+        border: 1px solid rgba(15, 23, 42, 0.06);
+        border-radius: 18px;
+        padding: 16px 18px;
+        margin-bottom: 12px;
+      }
+      section.warn {
+        background: #FFF1F2;
+        border-color: #FECDD3;
+      }
+      h2 { font-size: 14.5px; font-weight: 800; margin-bottom: 8px; color: #111827; }
+      section.warn h2 { color: #BE123C; }
+      p, li { font-size: 13.5px; color: #374151; margin-bottom: 6px; }
+      ul, ol { padding-left: 18px; }
+      p:last-child, li:last-child { margin-bottom: 0; }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      .btn-danger {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: #E11D48;
+        color: #FFFFFF;
+        font-size: 13.5px;
+        font-weight: 800;
+        text-decoration: none;
+      }
+      .btn-back {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 999px;
+        background: #111827;
+        color: #FFFFFF;
+        font-size: 13.5px;
+        font-weight: 800;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="top">
+        <a class="brand" href="/">살랑</a>
+        <div class="nav">
+          <a href="/terms.html">이용약관</a>
+          <a href="/privacy.html">개인정보처리방침</a>
+          <a class="active" href="/delete-account.html">계정 삭제</a>
+        </div>
+      </div>
+
+      <h1>계정 및 데이터 삭제 안내</h1>
+      <p class="date">앱 이름: 살랑 (com.tenpercentcoffee.sallang) · 최종 업데이트: 2026년 12월 22일</p>
+
+      <section class="warn">
+        <h2>즉시 영구 삭제 방법 (앱 재설치 불필요)</h2>
+        <ol>
+          <li>아래 <strong>“웹에서 로그인 후 즉시 회원 탈퇴”</strong> 버튼을 누릅니다.</li>
+          <li>연동해 둔 <strong>카카오 또는 Google 계정</strong>으로 로그인합니다.</li>
+          <li>계정 연동 창 하단의 <strong>“회원 탈퇴 (계정·서버 데이터 삭제)”</strong> → <strong>“영구 탈퇴 확인”</strong>을 누르면 서버의 모든 데이터가 즉시 삭제됩니다.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>앱 내에서 삭제하는 방법</h2>
+        <p><strong>살랑</strong> 앱 실행 → 우측 상단 <strong>설정</strong> → <strong>계정 관리</strong> → <strong>회원 탈퇴 (계정·서버 데이터 삭제)</strong></p>
+        <p>※ 비로그인 상태의 기기 기록은 <strong>설정 → 전체 초기화</strong> 또는 앱/브라우저 데이터 삭제로 즉시 삭제됩니다.</p>
+      </section>
+
+      <section>
+        <h2>삭제되는 데이터 항목</h2>
+        <ul>
+          <li>OAuth 계정 식별자, 닉네임, 이메일 주소</li>
+          <li>클라우드에 동기화된 투약·체중·체성분·식단·운동·수분·펜 재고 기록 일체</li>
+          <li>클라우드에 업로드된 식단·체성분·프로필 사진 일체</li>
+          <li>커플 방 내 본인 멤버 정보 및 주고받은 응원 메시지</li>
+          <li>모든 브라우저·기기 로그인 세션 토큰</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>보존되는 데이터 및 기간</h2>
+        <p>회원 탈퇴 완료 후 <strong>개인 식별이 가능한 계정·건강 기록·사진은 전혀 보존하지 않으며 즉시 영구 파기</strong>됩니다.</p>
+        <p>※ 서비스 품질 확인을 위한 익명 합산 방문 통계(원본 IP 미저장, 단방향 SHA-256 해시)는 개인 계정과 완전히 분리되어 있으며 최대 90일 후 자동 만료됩니다.</p>
+        <p>※ 계정 삭제 진행 중 문제가 있을 경우 <a href="mailto:help@mikan.day" style="color:#4D7C0F;font-weight:700;">help@mikan.day</a>로 문의해 주세요.</p>
+      </section>
+
+      <div class="actions">
+        <a class="btn-danger" href="/?action=delete-account">웹에서 로그인 후 즉시 회원 탈퇴</a>
+        <a class="btn-back" href="/">앱으로 돌아가기</a>
+      </div>
+    </main>
+  </body>
+</html>
